@@ -28,7 +28,7 @@ Android 7.0 or newer, 64-bit (arm64) phones.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to **install unknown apps** (Settings → Apps → Special access → Install unknown apps).
 3. Tap **Install**, open Bisim and allow the microphone.
 
-**Coming from 1.0.x?** Install 1.1.0 once by hand — the 1.0.x test builds cannot update themselves. From 1.1.0 on, Bisim updates itself.
+**Coming from 1.0.x?** Install the latest version once by hand — the 1.0.x test builds cannot update themselves. From 1.1.0 on, Bisim updates itself.
 
 ## How updates work
 Each release carries `update.json` and `update.json.sig`:
