@@ -9,18 +9,20 @@ Bisim turns your Android phone into a walkie-talkie. **Hold to talk, let go to l
 Android 7.0 or newer, 64-bit (arm64) phones.
 
 ## Features
-- **Push to talk** — one talker at a time, like a real radio; a busy channel tells you to wait.
-- **Open public channels** — pick your area and a frequency (100–999); anyone on it hears you. Live channels show how many are listening.
+- **Field Radio talk pad** — a big rubber pad with TX, RX and BUSY lamps; it clicks and vibrates on press, says ON AIR only once the channel is yours, and lifting your finger always stops talking. One talker at a time; a busy channel tells you to wait.
+- **Open public channels** — pick a frequency (100–999); anyone in your band on the same frequency hears you.
 - **Private channels** — a channel code plus a PIN, shared with your group yourself; never listed; end-to-end encrypted. Each talk turn is up to 60 seconds.
+- **Server or Direct** — voice goes through the server, or straight from phone to phone when every phone can reach the others; Auto picks the path.
 - **Keeps the line open** — reconnects across Wi-Fi/mobile data changes and runs with an ongoing notification so it can stay on with the screen off.
-- **Headset button** as the talk button; Opus audio with echo and noise suppression.
-- **Four themes**, a short intro on first launch, and built-in help.
+- **Talk keys** — hold a volume key or your headset button to talk; Opus audio with echo and noise suppression.
+- **Night, Day or Auto** theme (Auto follows your phone's dark mode), text that grows with your font size, a short intro on first launch, built-in help, and Help → Diagnostics to share a problem report.
 - **Signed, optional updates** from this repository.
 
 ## Privacy, plainly
 - **Private channels are end-to-end encrypted.** The key is derived on your phone from the channel code and PIN; the relay server cannot hear you. Five wrong PINs lock that phone out of the channel for 15 minutes.
 - **Public channels are encrypted in transit only** (phone ↔ relay). They are open to anyone on the same frequency and are **not** end-to-end encrypted.
-- No accounts. Name, area and settings stay on the phone; your name is shown only to people on the same channel. Voice is relayed live by LiveKit Cloud and is not recorded by Bisim.
+- **Direct path:** voice goes straight between the phones, encrypted, and the phones on that channel can see each other's internet address — so Direct on public channels stays off unless you turn it on.
+- No accounts. Name, quick channels and settings stay on the phone; your name is shown only to people on the same channel. On the server path voice is relayed live by LiveKit Cloud and is not recorded by Bisim. Diagnostics hold timings and states only and leave the phone only if you share them.
 - Permissions: microphone, notifications, nearby devices (headset buttons), and "install unknown apps" for Bisim's own updates.
 
 ## Install
